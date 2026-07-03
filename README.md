@@ -1,5 +1,11 @@
 # Last-Mile Delivery Tracker
-
+## 🔗 Live Demo
+   - **Hosted App:** https://lastmile-frontend-bo8b.onrender.com
+   - **Demo Logins:**
+     - Admin: `admin@lastmile.test` / `Admin@123`
+     - Agent: `agent1@lastmile.test` / `Agent@123`
+     - Customer: `customer@lastmile.test` / `Customer@123`
+     
 A full-stack delivery management platform: customers and admins create orders with
 auto-calculated charges, agents get assigned intelligently (auto or manual), and
 customers are notified by email at every status change.
