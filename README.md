@@ -1,11 +1,19 @@
 # Last-Mile Delivery Tracker
+<<<<<<< HEAD
 ## 🔗 Live Demo
+=======
+ ## 🔗 Live Demo
+>>>>>>> 3659bbbea08e3a94cc5635e65119f0efcecf5691
    - **Hosted App:** https://lastmile-frontend-bo8b.onrender.com
    - **Demo Logins:**
      - Admin: `admin@lastmile.test` / `Admin@123`
      - Agent: `agent1@lastmile.test` / `Agent@123`
      - Customer: `customer@lastmile.test` / `Customer@123`
+<<<<<<< HEAD
      
+=======
+
+>>>>>>> 3659bbbea08e3a94cc5635e65119f0efcecf5691
 A full-stack delivery management platform: customers and admins create orders with
 auto-calculated charges, agents get assigned intelligently (auto or manual), and
 customers are notified by email at every status change.
@@ -295,3 +303,4 @@ require `Authorization: Bearer <token>`.
   than live GPS tracking; SMS notifications are stubbed as a documented extension point (the
   `notify.js` module is structured so an SMS provider can be added alongside the existing email
   path without touching calling code).
+   "Add live demo link"
