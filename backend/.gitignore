@@ -1,0 +1,33 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Env files (never commit secrets)
+.env
+.env.local
+
+# Build artifacts
+dist/
+build/
+out/
+.next/
+
+# Database file + SQLite temp files (generated at runtime, not source)
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Logs
+*.log
+npm-debug.log*
+
+# Lockfiles left in the wrong place (backend/frontend each have their own)
+/package-lock.json
